@@ -1,0 +1,11 @@
+{
+ "rule": "R2_EXPIRY: contract end E -> new call expected in [E-12m, E-3m]",
+ "awards_with_end": 3295,
+ "recurring_12m_plus": 2357,
+ "after_dedupe": 1045,
+ "dropped_window_closed": 24,
+ "open_now": 144,
+ "radar_rows": 720,
+ "single_bid_rows": 352,
+ "window_open_by_2027_06": 535
+}

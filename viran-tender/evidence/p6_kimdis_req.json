@@ -1,0 +1,8 @@
+{
+ "tenders_citing_req": 86,
+ "found_in_kimdis": 72,
+ "signed_before_tender": 0.931,
+ "median_days_signed_before": 13.5,
+ "uploaded_before_tender": 0.847,
+ "median_days_uploaded_before_if_before": 13.0
+}

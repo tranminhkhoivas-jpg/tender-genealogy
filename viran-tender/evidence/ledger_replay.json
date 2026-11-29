@@ -1,0 +1,51 @@
+{
+ "rule": "ledger: forecasts the rules made on date D from data visible on D, scored on 28 Nov 2026",
+ "by_date": {
+  "2026-06-01": {
+   "A_plan_lines": {
+    "forecasts": 269,
+    "came_true": 133,
+    "share": 0.494,
+    "days": 179,
+    "planned_q4_2026": {
+     "forecasts": 30,
+     "came_true": 11,
+     "share": 0.367
+    }
+   },
+   "B_windows": {
+    "forecasts": 28,
+    "came_true": 10,
+    "share": 0.357,
+    "days": 180,
+    "closed_windows_included": 9,
+    "placebo_forecasts": 36,
+    "placebo_came_true": 3,
+    "placebo_share": 0.083
+   }
+  },
+  "2026-09-01": {
+   "A_plan_lines": {
+    "forecasts": 205,
+    "came_true": 69,
+    "share": 0.337,
+    "days": 87,
+    "planned_q4_2026": {
+     "forecasts": 30,
+     "came_true": 11,
+     "share": 0.367
+    }
+   },
+   "B_windows": {
+    "forecasts": 55,
+    "came_true": 11,
+    "share": 0.2,
+    "days": 88,
+    "closed_windows_included": 11,
+    "placebo_forecasts": 70,
+    "placebo_came_true": 4,
+    "placebo_share": 0.057
+   }
+  }
+ }
+}

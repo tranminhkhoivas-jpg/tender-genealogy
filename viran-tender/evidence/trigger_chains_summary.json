@@ -1,0 +1,8 @@
+{
+ "rule": "R4_CHAIN: same quoted trigger reference in >= 2 tenders of one buyer",
+ "chains": 11,
+ "tenders_in_chains": 24,
+ "later_tenders_warned": 13,
+ "median_lead_after_first": 28.0,
+ "chains_with_lead_30plus": 5
+}

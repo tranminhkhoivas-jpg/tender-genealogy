@@ -1,0 +1,11 @@
+{
+ "rule": "same buyer, same CPV4 competition call: real re-tender window [E-12m,E-3m] vs same-length window one year earlier [E-24m,E-15m], contracts started by E-24m, calls after the award notice only",
+ "cases": 44,
+ "of_backtest_cases": 151,
+ "hit_real_window": 0.545,
+ "hit_year_earlier": 0.545,
+ "tight_real_window": 0.159,
+ "tight_year_earlier": 0.159,
+ "real_only": 4,
+ "earlier_only": 4
+}

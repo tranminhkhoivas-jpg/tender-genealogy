@@ -1,0 +1,23 @@
+{
+ "generic_words": 861,
+ "rule": "M14 backtest on TED: result notice with no winner (2025) -> same buyer competition, shared CPV4, within 180 days",
+ "ted_errors": 0,
+ "awarded": {
+  "n": 259,
+  "hit": 0.456,
+  "placebo": 0.239,
+  "hit_tight": 0.166,
+  "placebo_tight": 0.004,
+  "hit_tight_14d_plus": 0.12,
+  "median_lead_days_tight": 52.0
+ },
+ "failed": {
+  "n": 259,
+  "hit": 0.645,
+  "placebo": 0.216,
+  "hit_tight": 0.359,
+  "placebo_tight": 0.023,
+  "hit_tight_14d_plus": 0.259,
+  "median_lead_days_tight": 29.0
+ }
+}

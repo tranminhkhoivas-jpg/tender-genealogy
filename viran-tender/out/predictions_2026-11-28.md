@@ -1,0 +1,133 @@
+# Tender Genealogy: sealed predictions of 2026-11-28
+
+Written once by `src/predictions.py`; its sha256 is printed in WRITEUP.md and HUB.md. Each line is a forecast that a tender which does not exist today will be published, with the rule and its measured rate. Judge us on the share that comes true, not on any single line.
+
+## A. Polish plan lines planned for Q4 2026 with no call yet (19)
+
+Forecast: a BZP call of the same buyer citing this plan line by 31 Mar 2027. Rate that applies (time-machine ledger, `src/ledger.py`): the same rule run as of 1 Sep 2026 listed 205 plan lines with no call yet; 69 (34%) got a citing call in the next 87 days (`out/ledger_2026-09-01_scored.md`). Earlier context: of plan lines whose planned quarter is over, 74% already had such a call (54 lines; Q3 lines, the closest horizon to the three months given here, 75% of 8; small samples, wide interval; `evidence/p2_plan_forward.json`). The set is only lines whose plan states a quarter (23% of the 368 lines read in 148 random plans), so it is a sample of the open plan lines, not all of them. Plan lines can also be dropped or merged by the buyer; a call that cites another line for the same purchase counts as a miss here.
+
+| buyer | line | subject | planned | value PLN | plan |
+|---|---|---|---|---|---|
+| OŚRODEK POMOCY SPOŁECZNEJ W SOKÓŁCE | 1.3.2 | Zamówienie publiczne na świadczenia specjalistycznych usług opiekuńczych dla osób z zaburz | 2026-Q4 | 2,272,720 | https://ezamowienia.gov.pl/mo-board/api/v1/Board/GetTenderPlanFile?bzpNoticeNumber=2026/BZP%2000026047/01/P |
+| Samorządowe Centrum Usług Wspólnych Gminy Łącko | 1.2.2 | Zakup i dostawa artykułów żywnościowych dla Samorządowego Centrum Usług Wspólnych Gminy Łą | 2026-Q4 | 900,000 | https://ezamowienia.gov.pl/mo-board/api/v1/Board/GetTenderPlanFile?bzpNoticeNumber=2026/BZP%2000050875/01/P |
+| Teatr Żydowski im. Estery Rachel i Idy Kamińskich - Centrum Kultury Jidysz | 1.3.1 | Usługi ochrony stałej oraz kwalifikowanej. | 2026-Q4 | 530,000 | https://ezamowienia.gov.pl/mo-board/api/v1/Board/GetTenderPlanFile?bzpNoticeNumber=2026/BZP%2000070591/01/P |
+| Ośrodek Pomocy Społecznej w Pszczynie | 1.3.2 | Zapewnienia schronienia dla osób bezdomnych z terenu gminy Pszczyna w 2027 roku | 2026-Q4 | 506,148 | https://ezamowienia.gov.pl/mo-board/api/v1/Board/GetTenderPlanFile?bzpNoticeNumber=2026/BZP%2000069587/01/P |
+| Środowiskowy Ośrodek Pomocy Społecznej w Brwinowie | 1.3.2 | Świadczenie usług schronienia dla osób bezdomnych dla osób z gminy Brwinów z usługami opie | 2026-Q4 | 459,900 | https://ezamowienia.gov.pl/mo-board/api/v1/Board/GetTenderPlanFile?bzpNoticeNumber=2026/BZP%2000049629/01/P |
+| PUBLICZNA SZKOŁA PODSTAWOWA NR 5 IM. STEFANA ŻEROMSKIEGO W OSTROWCU ŚWIĘTOKRZYSKIM | 1.3.1 | Usługa cateringowa dla uczniów Publicznej Szkoły Podstawowej nr 5 im. Stefana Żeromskiego  | 2026-Q4 | 410,000 | https://ezamowienia.gov.pl/mo-board/api/v1/Board/GetTenderPlanFile?bzpNoticeNumber=2026/BZP%2000093077/01/P |
+| TEATR ATENEUM im. STEFANA JARACZA | 1.3.2 | Ochrona fizyczna Teatru | 2026-Q4 | 400,000 | https://ezamowienia.gov.pl/mo-board/api/v1/Board/GetTenderPlanFile?bzpNoticeNumber=2026/BZP%2000070780/01/P |
+| Samorządowe Centrum Usług Wspólnych Gminy Łącko | 1.2.1 | Dostawa oleju opałowego do Hali Widowiskowo-Sportowej i placówek oświatowych Gminy Łącko | 2026-Q4 | 400,000 | https://ezamowienia.gov.pl/mo-board/api/v1/Board/GetTenderPlanFile?bzpNoticeNumber=2026/BZP%2000050875/01/P |
+| Miejski Urząd Pracy w Płocku | 1.3.1 | Świadczenie usług pocztowych | 2026-Q4 | 300,000 | https://ezamowienia.gov.pl/mo-board/api/v1/Board/GetTenderPlanFile?bzpNoticeNumber=2026/BZP%2000026074/01/P |
+| DOM POMOCY SPOŁECZNEJ W SREBRNEJ GÓRZE | 1.2.1 | Dostawa oleju opałowego lekkiego | 2026-Q4 | 287,805 | https://ezamowienia.gov.pl/mo-board/api/v1/Board/GetTenderPlanFile?bzpNoticeNumber=2026/BZP%2000028028/01/P |
+| Miasto Ruda Śląska - Centrum Kształcenia Zawodowego w Rudzie Śląskiej | 1.2.2 | Dostawy energii cieplnej do Centrum Kształcenia Zawodowego w Rudzie Śląskiej w 2027 roku. | 2026-Q4 | 273,000 | https://ezamowienia.gov.pl/mo-board/api/v1/Board/GetTenderPlanFile?bzpNoticeNumber=2026/BZP%2000026179/01/P |
+| ZESPÓŁ SZKÓŁ GASTRONOMICZNO-HOTELARSKICH | 1.3.1 | Sprzątanie i utrzymanie czystości w budynkach Zespołu Szkół Gastronomiczno-Hotelarskich | 2026-Q4 | 260,000 | https://ezamowienia.gov.pl/mo-board/api/v1/Board/GetTenderPlanFile?bzpNoticeNumber=2026/BZP%2000025759/01/P |
+| ZESPÓŁ SZKOŁA PODSTAWOWA I PRZEDSZKOLE IM. BOLESŁAWA CHROBREGO W BISKUPICACH | 1.3.1 | Usługa przygotowania i dostarczania posiłków dla uczniów szkoły i dzieci oddziału przedszk | 2026-Q4 | 250,000 | https://ezamowienia.gov.pl/mo-board/api/v1/Board/GetTenderPlanFile?bzpNoticeNumber=2026/BZP%2000093673/01/P |
+| ŻŁOBEK MIEJSKI NR 4 | 1.2.1 | Sukcesywna dostawa artykułów żywnościowych do Żłobka Miejskiego nr 4 w Toruniu w 2027 r. | 2026-Q4 | 242,857 | https://ezamowienia.gov.pl/mo-board/api/v1/Board/GetTenderPlanFile?bzpNoticeNumber=2026/BZP%2000069068/01/P |
+| SZKOŁA PODSTAWOWA NR 16 IM.MARII KONOPNICKIEJ | 1.2.2 | Sukcesywna dostawa oleju opałowego lekkiego do Szkoły Podstawowej nr 16 im. Marii Konopnic | 2026-Q4 | 217,185 | https://ezamowienia.gov.pl/mo-board/api/v1/Board/GetTenderPlanFile?bzpNoticeNumber=2026/BZP%2000027444/01/P |
+| OŚRODEK POMOCY SPOŁECZNEJ W FIRLEJU | 1.3.2 | Świadczenie usług opiekuńczych na rzecz mieszkańców Gminy Firlej | 2026-Q4 | 190,300 | https://ezamowienia.gov.pl/mo-board/api/v1/Board/GetTenderPlanFile?bzpNoticeNumber=2026/BZP%2000073083/01/P |
+| OŚRODEK POMOCY SPOŁECZNEJ W SOKÓŁCE | 1.3.1 | ŚWIADCZENIE USŁUG TYMCZASOWEGO SCHRONIENIA DLA OSÓB BEZDOMNYCH na rok 2027 | 2026-Q4 | 180,675 | https://ezamowienia.gov.pl/mo-board/api/v1/Board/GetTenderPlanFile?bzpNoticeNumber=2026/BZP%2000026047/01/P |
+| Ośrodek Pomocy Społecznej w Pszczynie | 1.3.1 | Ochrona osób i mienia w Ogrzewalni w Pszczynie w okresie od 01.01.2027 r. do 30.04.2027 r. | 2026-Q4 | 172,176 | https://ezamowienia.gov.pl/mo-board/api/v1/Board/GetTenderPlanFile?bzpNoticeNumber=2026/BZP%2000069587/01/P |
+| SZKOŁA PODSTAWOWA NR 16 IM.MARII KONOPNICKIEJ | 1.2.1 | Dostawa żywności na potrzeby Szkoły Podstawowej nr 16 w Bytomiu. | 2026-Q4 | 149,623 | https://ezamowienia.gov.pl/mo-board/api/v1/Board/GetTenderPlanFile?bzpNoticeNumber=2026/BZP%2000027444/01/P |
+
+## B. Re-tender windows open now with no same-class call of the buyer on TED (97)
+
+Forecast: a call of the same buyer in the same 4-digit CPV class before the window closes (contract end - 3 months). Rate that applies (time-machine ledger, `src/ledger.py`): the same rule run as of 1 Sep 2026 listed 55 open windows with no call yet; 11 (20%) got the call in the next 88 days, against 6% placebo (`out/ledger_2026-09-01_scored.md`; small sample; windows that closed since 1 Sep are scored up to their own close). For context, the full TED backtest is 60% against 16% placebo (`evidence/r2b_backtest.json`), but these windows are the ones still without a call weeks after opening (the other 47 already have one), so the leftover rate is the one to judge by.
+
+| buyer | country | contract | contract ends | window opened | window closes (settles) | award notice |
+|---|---|---|---|---|---|---|
+| Region Blekinge | SE | Anestesi- och plasmaläkemedel 2026 | 2027-03-02 | 2026-09-07 | 2026-12-02 | https://ted.europa.eu/en/notice/-/detail/612912-2026 |
+| Kristianstads kommun | SE | Multi-function printer (MFP) och skrivare 2026 | 2027-03-05 | 2026-08-03 | 2026-12-05 | https://ted.europa.eu/en/notice/-/detail/535816-2026 |
+| Bundesministerium für Wirtschaft, Energie und Tourismus | AT | Normenservice effects 2.0 - Nutzungslizenzen und Normen | 2027-03-09 | 2026-06-19 | 2026-12-09 | https://ted.europa.eu/en/notice/-/detail/421469-2026 |
+| Trafikverket Myndighet | SE | Utmatningstransformatorer 800-1250 KVA | 2027-03-21 | 2026-11-16 | 2026-12-21 | https://ted.europa.eu/en/notice/-/detail/795631-2026 |
+| . | AT | Kombiniertes E-Scooter- und E-Bike-Sharing | 2027-03-31 | 2026-06-16 | 2026-12-31 | https://ted.europa.eu/en/notice/-/detail/410571-2026 |
+| Auftraggeber sind die Republik Österreich (Bund), die Bundesbeschaffung GmbH sowie alle weiteren  Auftraggeber gemäß der den Ausschreibungsunterlagen beiliegenden Kundenliste. | AT | Influenza-Impfstoffe | 2027-03-31 | 2026-10-14 | 2026-12-31 | https://ausschreibungen.usp.gv.at/at.gv.bmdw.eproc-p/public/notice-detail?object=a2c49245-23b2-46e1-acc7-c5a78913a090-e9291864-799a-487e-b73f-37340861d88e |
+| Auftraggeber sind die Republik Österreich (Bund), die Bundesbeschaffung GmbH sowie alle weiteren Auftraggeber gemäß der den Ausschreibungsunterlagen beiliegenden Kundenliste. | AT | Influenza-Impfstoffe | 2027-03-31 | 2026-10-15 | 2026-12-31 | https://ted.europa.eu/en/notice/-/detail/711740-2026 |
+| Söderhamns kommun | SE | Läkemedelsautomater - Gävleborg | 2027-03-31 | 2026-07-02 | 2026-12-31 | https://ted.europa.eu/en/notice/-/detail/455931-2026 |
+| Östra Göinge kommun | SE | Sjuksköterska | 2027-03-31 | 2026-03-31 | 2026-12-31 | https://ted.europa.eu/en/notice/-/detail/89650-2026 |
+| СТОЛИЧНА ОБЩИНА | BG | Техническа поддръжка и аварийно-ремонтни дейности на уличното осветление на територията на | 2027-04-03 | 2026-05-06 | 2027-01-03 | https://ted.europa.eu/en/notice/-/detail/311696-2026 |
+| Gemeente Nijmegen | NL | Nieuwbouw school en bibliotheek Hof van Holland Nijmegen | 2027-04-15 | 2026-04-16 | 2027-01-15 | https://ted.europa.eu/en/notice/-/detail/259158-2026 |
+| Strålsäkerhetsmyndigheten | SE | Stöttning av Atomremontservice i Ukraina | 2027-04-16 | 2026-04-16 | 2027-01-16 | https://ted.europa.eu/en/notice/-/detail/235015-2026 |
+| Stockholm Vatten AB | SE | Framework agreement regarding Phosphorus precipitation | 2027-04-25 | 2026-04-25 | 2027-01-25 | https://ted.europa.eu/en/notice/-/detail/199848-2026 |
+| Hogeschool Inholland | NL | Vernieuwbouw Alkmaar Gebouw A Inholland | 2027-04-30 | 2026-04-30 | 2027-01-30 | https://ted.europa.eu/en/notice/-/detail/183095-2026 |
+| VZW Samenaankoop AZO | BE | 2025_AZO_ netwerkservices - 1 | 2027-05-01 | 2026-05-01 | 2027-02-01 | https://ted.europa.eu/en/notice/-/detail/259280-2026 |
+| DEPARTEMENT DE LA MARNE | FR | Produits d'entretien et d'hygiène | 2027-05-04 | 2026-06-02 | 2027-02-04 | https://ted.europa.eu/en/notice/-/detail/376814-2026 |
+| Arbeitsmarktservice Oberösterreich | AT | Deutschqualifizierung für das AMS Gmunden | 2027-05-15 | 2026-05-15 | 2027-02-15 | https://ted.europa.eu/en/notice/-/detail/277613-2026 |
+| Eigenbetrieb Schule und Gebäudewirtschaft - Kreis Bergstraße - Vergabestelle | DE | Neue Grundschule Marie Curie, Lorsch - Neubau - Galabauarbeiten | 2027-05-30 | 2026-05-30 | 2027-02-28 | https://ted.europa.eu/en/notice/-/detail/225302-2026 |
+| Fjársýsla ríkisins | IS | Splints for Public Health Department | 2027-05-31 | 2026-05-31 | 2027-02-28 | https://ted.europa.eu/en/notice/-/detail/698525-2025 |
+| Landeshauptstadt Wiesbaden - Der Magistrat | DE | Coaching von Bedarfsgemeinsch. | 2027-05-31 | 2026-09-03 | 2027-02-28 | https://ted.europa.eu/en/notice/-/detail/606278-2026 |
+| Fjársýsla ríkisins | IS | CAN - Service agreement regarding specialized facility and provision of services for an in | 2027-06-01 | 2026-06-15 | 2027-03-01 | https://ted.europa.eu/en/notice/-/detail/407845-2026 |
+| GKI Grenlandskommunenes Innkjøpsenhet | NO | Eatables | 2027-06-01 | 2026-06-01 | 2027-03-01 | https://ted.europa.eu/en/notice/-/detail/825536-2025 |
+| VZW Samenaankoop AZO | BE | AZO 2025 - Fietslease - 1 | 2027-06-01 | 2026-06-01 | 2027-03-01 | https://ted.europa.eu/en/notice/-/detail/259786-2026 |
+| Tecnocasic S.p.A. | IT | Procedura aperta per l'affidamento della fornitura continativa di reagenti chimici vari | 2027-06-22 | 2026-06-22 | 2027-03-22 | https://ted.europa.eu/en/notice/-/detail/82633-2026 |
+| Bundesstadt Bonn - Referat Vergabedienste | DE | Bundesstadt Bonn - Lieferung von sechs dreiachsigen Wechselladerfahrzeugen der 26t-Klasse | 2027-06-30 | 2026-06-30 | 2027-03-30 | https://ted.europa.eu/en/notice/-/detail/430149-2026 |
+| Gemeente Amersfoort | NL | Onderhandelingsprocedure overbruggingsovereenkomst MO | 2027-07-01 | 2026-07-01 | 2027-04-01 | https://ted.europa.eu/en/notice/-/detail/424747-2026 |
+| VZW Samenaankoop AZO | BE | AZO 2026 - Incontinentiemateriaal - 1 | 2027-07-01 | 2026-07-10 | 2027-04-01 | https://ted.europa.eu/en/notice/-/detail/479493-2026 |
+| Infrabel nv | BE | 0000792211_JPA_Q - 1 | 2027-07-13 | 2026-07-13 | 2027-04-13 | https://ted.europa.eu/en/notice/-/detail/95915-2026 |
+| Waterschap Scheldestromen | NL | Raamovereenkomst Bouwkundige projecten | 2027-07-13 | 2026-07-13 | 2027-04-13 | https://ted.europa.eu/en/notice/-/detail/805119-2025 |
+| Gobierno Vasco - Industria, Transición Energética y Sostenibilidad | ES | Gestión y desarrollo del programa de educación ambiental para la sostenibilidad, sensibili | 2027-07-14 | 2026-07-14 | 2027-04-14 | https://ted.europa.eu/en/notice/-/detail/832366-2025 |
+| Közbeszerzési és Ellátási Főigazgatóság | HU | Fixlapos műtőasztal beszerzése I. | 2027-07-19 | 2026-07-19 | 2027-04-19 | https://ted.europa.eu/en/notice/-/detail/477017-2026 |
+| Competition and Consumer Protection Commission (CCPC) | IE | The Provsion of Contact Management Services | 2027-07-25 | 2026-07-25 | 2027-04-25 | https://ted.europa.eu/en/notice/-/detail/187383-2026 |
+| AISA IMPIANTI SPA | IT | PROCEDURA APERTA PER L’AFFIDAMENTO DELL’APPALTO PER IL SERVIZIO DI TRASPORTO E SMALTIMENTO | 2027-07-31 | 2026-07-31 | 2027-04-30 | https://ted.europa.eu/en/notice/-/detail/149215-2026 |
+| Rogaland fylkeskommune | NO | Sub-contract: Haugesund | 2027-07-31 | 2026-07-31 | 2027-04-30 | https://ted.europa.eu/en/notice/-/detail/25432-2026 |
+| Belváros-Lipótváros Budapest Főváros V. kerület Önkormányzat | HU | Villamos energia beszerzése 2026-2027. | 2027-08-01 | 2026-08-01 | 2027-05-01 | https://ted.europa.eu/en/notice/-/detail/409732-2026 |
+| Министерство на отбраната | BG | „Извършване на техническа поддръжка на Система за гласови комуникации (Voice Communication | 2027-08-18 | 2026-09-17 | 2027-05-18 | https://ted.europa.eu/en/notice/-/detail/639505-2026 |
+| Luleå tekniska universitet | SE | Konsulttjänster IOT SOS SOA (Eclipse Arrowhead Framework) | 2027-08-25 | 2026-08-25 | 2027-05-25 | https://ted.europa.eu/en/notice/-/detail/8020-2026 |
+| Ayuntamiento de Mataró | ES | Contrato de gestión de la Escuela Municipal de Música de Mataró. | 2027-08-31 | 2026-08-31 | 2027-05-31 | https://ted.europa.eu/en/notice/-/detail/100750-2026 |
+| FMV | SE | Advanced Center for Experimentation & Simulation (ACES) | 2027-08-31 | 2026-08-31 | 2027-05-31 | https://ted.europa.eu/en/notice/-/detail/469698-2026 |
+| Provincie Drenthe | NL | Onderhandelingsprocedure zonder aankondiging inhuur | 2027-08-31 | 2026-08-31 | 2027-05-31 | https://ted.europa.eu/en/notice/-/detail/851424-2025 |
+| Polskie Porty Lotnicze S.A. | PL | Promocja i stymulacja pasażerskiego ruchu lotniczego na trasie Lotnisko Warszawa-Radom – L | 2027-09-01 | 2026-10-22 | 2027-06-01 | https://ted.europa.eu/en/notice/-/detail/733586-2026 |
+| Leibniz-Institut für Photonische Technologien e.V. | DE | ALD-Anlage | 2027-09-05 | 2026-09-22 | 2027-06-05 | https://ted.europa.eu/en/notice/-/detail/650714-2026 |
+| УНИВЕРСИТЕТСКА МНОГОПРОФИЛНА БОЛНИЦА ЗА АКТИВНО ЛЕЧЕНИЕ "СВ. ИВАН РИЛСКИ" ЕАД | BG | Вътрешен конкурентен избор: "Доставка на лекарствени продукти за нуждите на УМБАЛ "Св. Ива | 2027-09-12 | 2026-09-12 | 2027-06-12 | https://ted.europa.eu/en/notice/-/detail/511874-2026 |
+| Közbeszerzési és Ellátási Főigazgatóság | HU | Egészségügyi szekrények | 2027-09-13 | 2026-10-08 | 2027-06-13 | https://ted.europa.eu/en/notice/-/detail/694208-2026 |
+| COMMUNE DE NANTERRE | FR | Lot 1 : Prestations pour des actions de communications et l'achat de places lors de match  | 2027-09-14 | 2026-09-23 | 2027-06-14 | https://ted.europa.eu/en/notice/-/detail/654927-2026 |
+| Arbeitsmarktservice Oberösterreich | AT | Berufsorientierung und Qualifizierung für Erwachsene für das AMS Gmunden | 2027-09-17 | 2026-10-08 | 2027-06-17 | https://ausschreibungen.usp.gv.at/at.gv.bmdw.eproc-p/public/notice-detail?object=a2c49245-23b2-46e1-acc7-c5a78913a090-eb28b718-e97f-460c-9343-d8483b8c7fcd |
+| Arbeitsmarktservice Oberösterreich | AT | Find your Job - Berufsorientierung und Qualifizierung für das AMS Grieskirchen | 2027-09-17 | 2026-09-17 | 2027-06-17 | https://ted.europa.eu/en/notice/-/detail/341267-2026 |
+| Danish Ministry of Defence Acquisition and Logistics Organisation | DK | Indkøb og vedligeholdelse af palleløftere, gaffelstablere og gaffeltrucks | 2027-09-18 | 2026-09-18 | 2027-06-18 | https://ted.europa.eu/en/notice/-/detail/793469-2025 |
+| Pražské služby, a.s. | CZ | Dodávky komunálních vysavačů a příslušenství | 2027-09-25 | 2026-10-27 | 2027-06-25 | https://ted.europa.eu/en/notice/-/detail/742017-2026 |
+| Stadt Essen- Immobilienwirtschaft | DE | Frida-Levy-Gesamtschule, Varnhorstraße 2, 45127 Essen, Interim in Containerbauweise | 2027-09-27 | 2026-09-27 | 2027-06-27 | https://ted.europa.eu/en/notice/-/detail/367307-2026 |
+| Technické služby Zlín, s.r.o. | CZ | Dodávky asfaltové směsi na vysprávky vozovek | 2027-09-27 | 2026-09-27 | 2027-06-27 | https://ted.europa.eu/en/notice/-/detail/298244-2026 |
+| Seinäjoen kaupunki | FI | Alakylän koulun peruskorjaus ja laajennus, RAKENNUSURAKKA pääurakkana | 2027-09-29 | 2026-09-29 | 2027-06-29 | https://ted.europa.eu/en/notice/-/detail/334415-2026 |
+| Eurajoen kunta | FI | Alue 1. Eurajoen keskustan urakka-alue | 2027-09-30 | 2026-09-30 | 2027-06-30 | https://ted.europa.eu/en/notice/-/detail/93900-2026 |
+| Ferservizi S.p.A. (società con socio unico soggetta alla direzione e coordinamento di Ferrovie dello Stato Italiane S.p.A.) in nome e per conto di Ferrovie dello Stato Italiane S.p.A. e nell'interesse delle Società del Gruppo FSI individuate nel Disciplinare di gara. | IT | Lotto 1_Copertura assicurativa Corpi e Veicoli Ferroviari Primary per le Società del Grupp | 2027-09-30 | 2026-10-09 | 2027-06-30 | https://ted.europa.eu/en/notice/-/detail/696917-2026 |
+| Koopkoepel vzw | BE | DIEPVRIESVOEDING - ALLE PROVINCIES BEHALVE WEST-VLAANDEREN | 2027-09-30 | 2026-09-30 | 2027-06-30 | https://ted.europa.eu/en/notice/-/detail/154908-2026 |
+| Lapin hyvinvointialue | FI | Gastroenterologia (Länsi-Pohjan keskussairaala) | 2027-09-30 | 2026-09-30 | 2027-06-30 | https://ted.europa.eu/en/notice/-/detail/598556-2026 |
+| Lapin hyvinvointialue | FI | Keskeytysilmoitus hankinnan osa-alueesta 2: Lapin hyvinvointialue - Sote-alan henkilöstövu | 2027-09-30 | 2026-09-30 | 2027-06-30 | https://ted.europa.eu/en/notice/-/detail/665388-2026 |
+| Ministerie van Volksgezondheid, Welzijn en Sport | NL | Verpakken en logistieke dienstverlening medicinale cannabis 2025 | 2027-09-30 | 2026-09-30 | 2027-06-30 | https://ted.europa.eu/en/notice/-/detail/326058-2026 |
+| SOGGETTO AGGREGATORE REGIONE TOSCANA - Consorzio Energia Toscana | IT | LOTTO N 1: “TOSCANA CENTRO” | 2027-09-30 | 2026-09-30 | 2027-06-30 | https://ted.europa.eu/en/notice/-/detail/644558-2026 |
+| Správa státních hmotných rezerv | CZ | 26-104 Nákup 20 000 tis. l Jet A1 | 2027-09-30 | 2026-09-30 | 2027-06-30 | https://ted.europa.eu/en/notice/-/detail/658827-2026 |
+| Uppsala kommun | SE | Ramavtal Transport av måltider | 2027-09-30 | 2026-09-30 | 2027-06-30 | https://ted.europa.eu/en/notice/-/detail/189089-2026 |
+| Östra Göinge kommun | SE | B Ny-, om- och tillbyggnadsarbeten avseende byggnadsarbeten under 10 000 000 | 2027-09-30 | 2026-09-30 | 2027-06-30 | https://ted.europa.eu/en/notice/-/detail/389750-2026 |
+| Budapest Főváros XI. Kerület Újbuda Önkormányzata | HU | Sport 11 fűtési hőenergia beszerzése 2026-2027 | 2027-10-01 | 2026-10-29 | 2027-07-01 | https://ted.europa.eu/en/notice/-/detail/752403-2026 |
+| COMUNE DI LECCO | IT | SERVIZIO DI MANUTENZIONE BIENNALE DEL VERDE PUBBLICO COMUNALE 2025 2027 A MEZZO DI ACCORDO | 2027-10-01 | 2026-10-01 | 2027-07-01 | https://ted.europa.eu/en/notice/-/detail/115425-2026 |
+| Magyar Földgáztároló Zártkörűen Működő Részvénytársaság | HU | Földgáz beszerzése a 2026/2027. gázévre | 2027-10-01 | 2026-11-04 | 2027-07-01 | https://ted.europa.eu/en/notice/-/detail/765299-2026 |
+| Stichting Kinderstad | NL | Aannemer nieuwbouw De Blaak | 2027-10-01 | 2026-10-01 | 2027-07-01 | https://ted.europa.eu/en/notice/-/detail/587463-2026 |
+| Ministerstvo vnitra | CZ | Dodávky náhradních dílů, oprav, modifikací, modernizace a služeb pro vrtulníky střední hmo | 2027-10-02 | 2026-10-02 | 2027-07-02 | https://ted.europa.eu/en/notice/-/detail/239312-2026 |
+| Arbeitsmarktservice Oberösterreich | AT | TOP - Orientierung und Vermittlungsunterstützung für Jugendliche und junge Erwachsene | 2027-10-15 | 2026-10-15 | 2027-07-15 | https://ted.europa.eu/en/notice/-/detail/411719-2026 |
+| Stockholm Vatten AB | SE | Järnsulfat till reningsverken | 2027-10-15 | 2026-10-15 | 2027-07-15 | https://ted.europa.eu/en/notice/-/detail/199387-2026 |
+| МЕДИЦИНСКИ УНИВЕРСИТЕТ | BG | Игли и принадлежности за хирургически шевове | 2027-10-16 | 2026-10-16 | 2027-07-16 | https://ted.europa.eu/en/notice/-/detail/341356-2026 |
+| Centrale Unica di Committenza del Tavoliere per conto del Comune di Cerignola | IT | Carta e Cartone compreso selezione e pressatura | 2027-10-20 | 2026-10-20 | 2027-07-20 | https://ted.europa.eu/en/notice/-/detail/125876-2026 |
+| МЕДИЦИНСКИ УНИВЕРСИТЕТ | BG | Изкуствени челюсти | 2027-10-20 | 2026-10-20 | 2027-07-20 | https://ted.europa.eu/en/notice/-/detail/341356-2026 |
+| Държавна агенция "Държавен резерв и военновременни запаси" | BG | Доставка на автомобилен бензин А95-H, зимен, клас "C", минерален без биокомпоненти | 2027-10-22 | 2026-10-29 | 2027-07-22 | https://ted.europa.eu/en/notice/-/detail/749733-2026 |
+| Държавна агенция "Държавен резерв и военновременни запаси" | BG | Доставка на гориво за дизелови двигатели, зимно, ниво "Е", минерално без биокомпоненти | 2027-10-23 | 2026-10-23 | 2027-07-23 | https://ted.europa.eu/en/notice/-/detail/670490-2026 |
+| Isavia ohf. | IS | Operation of Restaurant Services at Keflavík International Airport | 2027-10-30 | 2026-10-30 | 2027-07-30 | https://ted.europa.eu/en/notice/-/detail/23404-2026 |
+| Gävle kommun | SE | Gymnasieantagning | 2027-10-31 | 2026-10-31 | 2027-07-31 | https://ted.europa.eu/en/notice/-/detail/805388-2025 |
+| Instytut Rybactwa Śródlądowego im. Stanisława Sakowicza – Państwowy Instytut Badawczy | PL | Świadczenie sukcesywnej usługi badawczej polegającej na wykonaniu chemicznych oznaczeń 11  | 2027-10-31 | 2026-10-31 | 2027-07-31 | https://ted.europa.eu/en/notice/-/detail/715669-2026 |
+| Lillestrøm Kommune | NO | Framework agreement for electrician services | 2027-10-31 | 2026-10-31 | 2027-07-31 | https://ted.europa.eu/en/notice/-/detail/270767-2026 |
+| Rijkswaterstaat Programma's, Projecten en Onderhoud | NL | 31212908 Vervanging verlichting Schipholtunnel | 2027-10-31 | 2026-10-31 | 2027-07-31 | https://ted.europa.eu/en/notice/-/detail/376317-2026 |
+| Seinäjoen kaupunki | FI | Kanta-Seinäjoki, aurausalue 2 | 2027-10-31 | 2026-10-31 | 2027-07-31 | https://ted.europa.eu/en/notice/-/detail/141380-2026 |
+| Movar Iks | NO | Construction contract OB2 - Møllebakken and Brevik pump stations | 2027-11-01 | 2026-11-01 | 2027-08-01 | https://ted.europa.eu/en/notice/-/detail/561101-2026 |
+| СТОЛИЧЕН ЕЛЕКТРОТРАНСПОРТ ЕАД | BG | “Извършване на денонощна въоръжена физическа охрана на обекти на “Столичен електротранспор | 2027-11-01 | 2026-11-03 | 2027-08-01 | https://ted.europa.eu/en/notice/-/detail/763116-2026 |
+| Örebro kommun | SE | Fabriksny lastbil | 2027-11-02 | 2026-11-06 | 2027-08-02 | https://ted.europa.eu/en/notice/-/detail/772919-2026 |
+| Luleå kommun | SE | Tunaskolan om- och tillbyggnad, Mjölkudden 3:36 | 2027-11-07 | 2026-11-07 | 2027-08-07 | https://ted.europa.eu/en/notice/-/detail/852157-2025 |
+| Waterschap Scheldestromen | NL | Leveren en onderhoud van rotating equipment en appendages | 2027-11-09 | 2026-11-09 | 2027-08-09 | https://ted.europa.eu/en/notice/-/detail/813331-2025 |
+| Közbeszerzési és Ellátási Főigazgatóság | HU | 2D mammográf készülék beszerzése | 2027-11-10 | 2026-11-10 | 2027-08-10 | https://ted.europa.eu/en/notice/-/detail/710925-2026 |
+| Communauté Urbaine de Dunkerque | FR | EXPLOITATION DU CENTRE DE PREPARATION DE LA MATIERE (CPM) DE LA COMMUNAUTE URBAINE DE DUNK | 2027-11-13 | 2026-11-13 | 2027-08-13 | https://ted.europa.eu/en/notice/-/detail/347493-2026 |
+| ČEZ, a. s. | CZ | Doručování Poštovních zásilek | 2027-11-13 | 2026-11-13 | 2027-08-13 | https://ted.europa.eu/en/notice/-/detail/269734-2026 |
+| MVM Paksi Atomerőmű Zártkörűen Működő Részvénytársaság | HU | 1. blokki reaktortartály belső anyagvizsgálata | 2027-11-15 | 2026-11-15 | 2027-08-15 | https://ted.europa.eu/en/notice/-/detail/684611-2026 |
+| ENDESA, S.A. y todas las sociedades y establecimientos permanentes del Grupo ENEL radicados en España y Portugal | ES | W_GRD_ES_GGEE TENERIFE | 2027-11-18 | 2026-11-18 | 2027-08-18 | https://ted.europa.eu/en/notice/-/detail/783527-2026 |
+| Viken Vest Innkjøpssamarbeid (VVI) | NO | (2025/3267) Workwear, linens and shoes for health/institutions, kitchen and cleaners, fram | 2027-11-19 | 2026-11-19 | 2027-08-19 | https://ted.europa.eu/en/notice/-/detail/197849-2026 |
+| Arbeitsmarktservice Wien | AT | Deutsch für Personen mit maximal Pflichtschulabschluss West (PS WEST)- 1.WB. | 2027-11-20 | 2026-11-20 | 2027-08-20 | https://ted.europa.eu/en/notice/-/detail/534616-2026 |
+| Exploateringsförvaltningen | SE | Upphandling av Fastighetsförvaltning jour – mottagande, bedömning och samt hantering och å | 2027-11-21 | 2026-11-21 | 2027-08-21 | https://ted.europa.eu/en/notice/-/detail/450113-2026 |
+| GENERALNI SEKRETARIAT VLADE REPUBLIKE SLOVENIJE | SI | Storitve pisnega prevajanja, jezikovne redakcije mednarodnih sporazumov in pogodb ter lekt | 2027-11-23 | 2026-11-23 | 2027-08-23 | https://ted.europa.eu/en/notice/-/detail/324873-2026 |
+| OSAKIDETZA - Servicio Vasco de Salud - Organización Sanitaria Integrada Bajo Deba (Impulsora) | ES | 1 - Lentes y Equipos quirúrgicos básicos para Cirugía de Cataratas | 2027-11-25 | 2026-11-25 | 2027-08-25 | https://ted.europa.eu/en/notice/-/detail/802450-2025 |
+| Stadt Alsdorf | DE | Schlüsselfertige Errichtung einer dreizügigen Realschule mit Zweifachsporthalle und Außena | 2027-11-26 | 2026-11-26 | 2027-08-26 | https://ted.europa.eu/en/notice/-/detail/226762-2026 |
+| Stadt Essen- Immobilienwirtschaft | DE | Frida-Levy-Gesamtschule, Varnhorstraße 2, 45127 Essen, Interim in Containerbauweise | 2027-11-26 | 2026-11-26 | 2027-08-26 | https://ted.europa.eu/en/notice/-/detail/653810-2026 |

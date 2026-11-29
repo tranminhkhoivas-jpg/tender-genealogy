@@ -1,0 +1,12 @@
+{
+ "tenders_with_documents": 5877,
+ "shapes_kept": 71,
+ "countries": 20,
+ "known_rediscovered": 4,
+ "known_rank_in_country": {
+  "CZ EU project number (CZ operational programmes)": 1,
+  "IT CUP project code (OpenCUP)": 1,
+  "IT CUI programme code (MIT three-year plan)": 3,
+  "PL BZP procurement plan line": 1
+ }
+}

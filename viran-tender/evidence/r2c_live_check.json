@@ -1,0 +1,46 @@
+{
+ "rule": "R2 live: open window -> same buyer competition with shared CPV4 on TED since window_open (as of TODAY)",
+ "today": "2026-11-28",
+ "open_windows": 144,
+ "ted_errors": 0,
+ "buyers_found_on_ted": 128,
+ "hits": 47,
+ "hits_tight": 3,
+ "hit_share_of_buyers_on_ted": 0.367,
+ "hit_share_all": 0.326,
+ "placebo_share_all": 0.104,
+ "specific_class_share_all": 0.236,
+ "placebo_specific_class_share_all": 0.069,
+ "tight_share_all": 0.021,
+ "placebo_tight_share_all": 0.0,
+ "median_days_window_open": 62,
+ "by_subset": {
+  "single_bid_false": {
+   "n": 62,
+   "hit_share": 0.452,
+   "placebo_share": 0.097,
+   "median_days_open": 87
+  },
+  "single_bid_true": {
+   "n": 82,
+   "hit_share": 0.232,
+   "placebo_share": 0.11,
+   "median_days_open": 59
+  },
+  "renewable_false": {
+   "n": 119,
+   "hit_share": 0.294,
+   "placebo_share": 0.101
+  },
+  "renewable_true": {
+   "n": 25,
+   "hit_share": 0.48,
+   "placebo_share": 0.12
+  }
+ },
+ "single_bid_by_country": {
+  "countries": 7,
+  "single_bid_lower": 6,
+  "tied": 1
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "rule": "R1_PIN: prior_info notice -> call for tenders within 18 months",
+ "pins_total": 1444,
+ "filtered_out_not_early_warning": {
+  "prior_info_dropped": 346,
+  "competition_dropped": 8
+ },
+ "pairs": 351,
+ "pairs_declared": 143,
+ "pairs_inferred": 208,
+ "pins_followed_by_call_share": 0.214,
+ "lead_days_median": 71.0,
+ "lead_days_p25": 47.0,
+ "lead_days_p75": 115.0,
+ "calls_total": 13261,
+ "calls_with_pin_share": 0.022,
+ "by_country": [
+  {
+   "country": "FI",
+   "count": 59,
+   "median": 89.0
+  },
+  {
+   "country": "NO",
+   "count": 39,
+   "median": 119.0
+  },
+  {
+   "country": "GB",
+   "count": 34,
+   "median": 57.5
+  },
+  {
+   "country": "ES",
+   "count": 33,
+   "median": 73.0
+  },
+  {
+   "country": "NL",
+   "count": 23,
+   "median": 50.0
+  },
+  {
+   "country": "DE",
+   "count": 17,
+   "median": 56.0
+  },
+  {
+   "country": "DK",
+   "count": 16,
+   "median": 62.0
+  },
+  {
+   "country": "PL",
+   "count": 15,
+   "median": 53.0
+  },
+  {
+   "country": "SE",
+   "count": 14,
+   "median": 78.5
+  },
+  {
+   "country": "AT",
+   "count": 9,
+   "median": 119.0
+  },
+  {
+   "country": "BE",
+   "count": 9,
+   "median": 84.0
+  },
+  {
+   "country": "IT",
+   "count": 9,
+   "median": 64.0
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "rule": "P2: line in a buyer's first 2026 procurement plan (section 1, below EU thresholds) -> BZP contract notice of the same buyer citing that plan and line, by 2026-11-27",
+ "plans_listed": 288,
+ "plans_read": 148,
+ "lines": 368,
+ "share_tendered": 0.63,
+ "median_lead_days": 146.5,
+ "share_tendered_by_planned_q": {
+  "2026-Q1": {
+   "n": 14,
+   "tendered": 0.857
+  },
+  "2026-Q2": {
+   "n": 29,
+   "tendered": 0.759
+  },
+  "2026-Q3": {
+   "n": 8,
+   "tendered": 0.75
+  },
+  "2026-Q4": {
+   "n": 32,
+   "tendered": 0.406
+  }
+ },
+ "lines_quarter_over": 54,
+ "share_quarter_over_tendered": 0.741,
+ "q4_lines": 32,
+ "q4_open": 19,
+ "q4_open_value_pln": 8402389.02,
+ "share_planned_quarter_known": 0.234
+}

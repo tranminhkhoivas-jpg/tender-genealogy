@@ -1,0 +1,7 @@
+{
+ "sample_calls": 300,
+ "ted_errors": 0,
+ "share_buyer_published_any_pin": 0.397,
+ "share_loose_pin_upper_bound": 0.203,
+ "share_tight_pin": 0.187
+}

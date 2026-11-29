@@ -1,0 +1,98 @@
+{
+ "rule": "P4: a CUP in the public OpenCUP PNRR list (published 19 Feb 2024) -> an ANAC tender (CIG) citing it, 1 Mar 2024 - 28 Feb 2025",
+ "pnrr_cups": 317635,
+ "cohort_months": "2023-11..2024-01",
+ "cohort": 66109,
+ "purchase_cups": 14055,
+ "purchase_tendered_share": 0.394,
+ "purchase_median_lead_days": 250.0,
+ "purchase_median_days_from_public_list": 207.0,
+ "by_nature": {
+  "goods": {
+   "n": 174,
+   "tendered": 0.046
+  },
+  "services": {
+   "n": 13382,
+   "tendered": 0.404
+  },
+  "works": {
+   "n": 499,
+   "tendered": 0.267
+  }
+ },
+ "purchase_open_call_share": 0.009,
+ "purchase_open_call_median_lead_days": 250.0,
+ "first_cig_procedure": {
+  "AFFIDAMENTO DIRETTO": 0.94,
+  "AFFIDAMENTO DIRETTO IN ADESIONE AD ACCORDO QUADRO/CONVENZIONE": 0.019,
+  "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE": 0.018,
+  "AFFIDAMENTO DIRETTO A SOCIETA' IN HOUSE": 0.006,
+  "ALTRA PROCEDURA A FASE UNICA": 0.005,
+  "PROCEDURA DI GARA": 0.004
+ },
+ "cost_5m_plus": {
+  "n": 88,
+  "tendered": 0.523,
+  "open_call": 0.136
+ },
+ "works_1m_plus": {
+  "n": 71,
+  "tendered": 0.197,
+  "open_call": 0.014
+ },
+ "control_cups": 52054,
+ "control_tendered_share": 0.0,
+ "control_natures": {
+  "CONCESSIONE DI CONTRIBUTI AD ALTRI SOGGETTI (DIVERSI DA UNITA' PRODUTTIVE)": 46911,
+  "CONCESSIONE DI INCENTIVI AD UNITA' PRODUTTIVE": 5143
+ },
+ "window_cigs_linked_to_pnrr": 31310,
+ "value_by_procedure": {
+  "cigs": 9682,
+  "eur": 996635392,
+  "call-off from framework or convention": {
+   "cigs": 4,
+   "eur": 14640162,
+   "eur_share": 0.015,
+   "cig_share": 0.0,
+   "median_eur": 3321753
+  },
+  "direct award": {
+   "cigs": 9336,
+   "eur": 700571446,
+   "eur_share": 0.703,
+   "cig_share": 0.964,
+   "median_eur": 12640
+  },
+  "negotiated without publication": {
+   "cigs": 173,
+   "eur": 23630494,
+   "eur_share": 0.024,
+   "cig_share": 0.018,
+   "median_eur": 22115
+  },
+  "open call": {
+   "cigs": 165,
+   "eur": 257682843,
+   "eur_share": 0.259,
+   "cig_share": 0.017,
+   "median_eur": 19566
+  },
+  "other": {
+   "cigs": 4,
+   "eur": 110448,
+   "eur_share": 0.0,
+   "cig_share": 0.0,
+   "median_eur": 28350
+  },
+  "direct_award_eur_share_without_largest": 0.505,
+  "open_call_eur_share_without_largest": 0.431,
+  "largest_contract": {
+   "cig": "B1769A3CA4",
+   "eur": 398071873,
+   "proc": "direct award"
+  },
+  "framework_or_convention_in_title_cigs": 42
+ }
+}

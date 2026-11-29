@@ -1,0 +1,585 @@
+{
+ "rule": "C1 cascade: building-works award (CPV 4521x) -> same buyer calls in CPV division B in months 6-30, vs the 24 months before, vs control awards (difference-in-differences)",
+ "works_buyers": 155,
+ "control_buyers": 156,
+ "pairs_kept": [
+  {
+   "B": "19",
+   "name": "",
+   "works_buyers_calling_after": 15,
+   "works_before": 0.045,
+   "works_after": 0.097,
+   "control_before": 0.115,
+   "control_after": 0.09,
+   "lift_dd": 2.76
+  },
+  {
+   "B": "64",
+   "name": "",
+   "works_buyers_calling_after": 20,
+   "works_before": 0.077,
+   "works_after": 0.129,
+   "control_before": 0.199,
+   "control_after": 0.122,
+   "lift_dd": 2.72
+  },
+  {
+   "B": "37",
+   "name": "sports / music",
+   "works_buyers_calling_after": 19,
+   "works_before": 0.052,
+   "works_after": 0.123,
+   "control_before": 0.077,
+   "control_after": 0.09,
+   "lift_dd": 2.04
+  },
+  {
+   "B": "63",
+   "name": "",
+   "works_buyers_calling_after": 16,
+   "works_before": 0.065,
+   "works_after": 0.103,
+   "control_before": 0.141,
+   "control_after": 0.135,
+   "lift_dd": 1.68
+  },
+  {
+   "B": "92",
+   "name": "",
+   "works_buyers_calling_after": 21,
+   "works_before": 0.103,
+   "works_after": 0.135,
+   "control_before": 0.096,
+   "control_after": 0.083,
+   "lift_dd": 1.51
+  },
+  {
+   "B": "18",
+   "name": "",
+   "works_buyers_calling_after": 18,
+   "works_before": 0.097,
+   "works_after": 0.116,
+   "control_before": 0.199,
+   "control_after": 0.16,
+   "lift_dd": 1.49
+  },
+  {
+   "B": "35",
+   "name": "security",
+   "works_buyers_calling_after": 24,
+   "works_before": 0.161,
+   "works_after": 0.155,
+   "control_before": 0.205,
+   "control_after": 0.135,
+   "lift_dd": 1.46
+  },
+  {
+   "B": "31",
+   "name": "electrical",
+   "works_buyers_calling_after": 36,
+   "works_before": 0.219,
+   "works_after": 0.232,
+   "control_before": 0.34,
+   "control_after": 0.25,
+   "lift_dd": 1.44
+  },
+  {
+   "B": "51",
+   "name": "",
+   "works_buyers_calling_after": 24,
+   "works_before": 0.129,
+   "works_after": 0.155,
+   "control_before": 0.186,
+   "control_after": 0.167,
+   "lift_dd": 1.34
+  },
+  {
+   "B": "03",
+   "name": "",
+   "works_buyers_calling_after": 16,
+   "works_before": 0.077,
+   "works_after": 0.103,
+   "control_before": 0.147,
+   "control_after": 0.147,
+   "lift_dd": 1.33
+  },
+  {
+   "B": "77",
+   "name": "",
+   "works_buyers_calling_after": 36,
+   "works_before": 0.258,
+   "works_after": 0.232,
+   "control_before": 0.218,
+   "control_after": 0.147,
+   "lift_dd": 1.33
+  },
+  {
+   "B": "33",
+   "name": "medical equipment",
+   "works_buyers_calling_after": 28,
+   "works_before": 0.161,
+   "works_after": 0.181,
+   "control_before": 0.378,
+   "control_after": 0.327,
+   "lift_dd": 1.3
+  }
+ ],
+ "median_lag_days": {
+  "19": 385.0,
+  "64": 458.5,
+  "37": 469.0,
+  "63": 364.0,
+  "92": 367.0,
+  "18": 501.5,
+  "35": 360.5,
+  "31": 417.5,
+  "51": 374.0,
+  "03": 455.0,
+  "77": 317.5,
+  "33": 313.5
+ },
+ "open_windows": 72,
+ "open_without_follow_on_yet": 30,
+ "all_pairs": [
+  {
+   "B": "19",
+   "name": "",
+   "works_buyers_calling_after": 15,
+   "works_before": 0.045,
+   "works_after": 0.097,
+   "control_before": 0.115,
+   "control_after": 0.09,
+   "lift_dd": 2.76
+  },
+  {
+   "B": "64",
+   "name": "",
+   "works_buyers_calling_after": 20,
+   "works_before": 0.077,
+   "works_after": 0.129,
+   "control_before": 0.199,
+   "control_after": 0.122,
+   "lift_dd": 2.72
+  },
+  {
+   "B": "70",
+   "name": "",
+   "works_buyers_calling_after": 6,
+   "works_before": 0.032,
+   "works_after": 0.039,
+   "control_before": 0.045,
+   "control_after": 0.026,
+   "lift_dd": 2.1
+  },
+  {
+   "B": "37",
+   "name": "sports / music",
+   "works_buyers_calling_after": 19,
+   "works_before": 0.052,
+   "works_after": 0.123,
+   "control_before": 0.077,
+   "control_after": 0.09,
+   "lift_dd": 2.04
+  },
+  {
+   "B": "73",
+   "name": "",
+   "works_buyers_calling_after": 9,
+   "works_before": 0.039,
+   "works_after": 0.058,
+   "control_before": 0.09,
+   "control_after": 0.077,
+   "lift_dd": 1.75
+  },
+  {
+   "B": "63",
+   "name": "",
+   "works_buyers_calling_after": 16,
+   "works_before": 0.065,
+   "works_after": 0.103,
+   "control_before": 0.141,
+   "control_after": 0.135,
+   "lift_dd": 1.68
+  },
+  {
+   "B": "92",
+   "name": "",
+   "works_buyers_calling_after": 21,
+   "works_before": 0.103,
+   "works_after": 0.135,
+   "control_before": 0.096,
+   "control_after": 0.083,
+   "lift_dd": 1.51
+  },
+  {
+   "B": "76",
+   "name": "",
+   "works_buyers_calling_after": 3,
+   "works_before": 0.013,
+   "works_after": 0.019,
+   "control_before": 0.013,
+   "control_after": 0.013,
+   "lift_dd": 1.5
+  },
+  {
+   "B": "18",
+   "name": "",
+   "works_buyers_calling_after": 18,
+   "works_before": 0.097,
+   "works_after": 0.116,
+   "control_before": 0.199,
+   "control_after": 0.16,
+   "lift_dd": 1.49
+  },
+  {
+   "B": "35",
+   "name": "security",
+   "works_buyers_calling_after": 24,
+   "works_before": 0.161,
+   "works_after": 0.155,
+   "control_before": 0.205,
+   "control_after": 0.135,
+   "lift_dd": 1.46
+  },
+  {
+   "B": "31",
+   "name": "electrical",
+   "works_buyers_calling_after": 36,
+   "works_before": 0.219,
+   "works_after": 0.232,
+   "control_before": 0.34,
+   "control_after": 0.25,
+   "lift_dd": 1.44
+  },
+  {
+   "B": "22",
+   "name": "printed matter",
+   "works_buyers_calling_after": 11,
+   "works_before": 0.065,
+   "works_after": 0.071,
+   "control_before": 0.135,
+   "control_after": 0.109,
+   "lift_dd": 1.36
+  },
+  {
+   "B": "51",
+   "name": "",
+   "works_buyers_calling_after": 24,
+   "works_before": 0.129,
+   "works_after": 0.155,
+   "control_before": 0.186,
+   "control_after": 0.167,
+   "lift_dd": 1.34
+  },
+  {
+   "B": "03",
+   "name": "",
+   "works_buyers_calling_after": 16,
+   "works_before": 0.077,
+   "works_after": 0.103,
+   "control_before": 0.147,
+   "control_after": 0.147,
+   "lift_dd": 1.33
+  },
+  {
+   "B": "77",
+   "name": "",
+   "works_buyers_calling_after": 36,
+   "works_before": 0.258,
+   "works_after": 0.232,
+   "control_before": 0.218,
+   "control_after": 0.147,
+   "lift_dd": 1.33
+  },
+  {
+   "B": "33",
+   "name": "medical equipment",
+   "works_buyers_calling_after": 28,
+   "works_before": 0.161,
+   "works_after": 0.181,
+   "control_before": 0.378,
+   "control_after": 0.327,
+   "lift_dd": 1.3
+  },
+  {
+   "B": "32",
+   "name": "AV / telecom",
+   "works_buyers_calling_after": 35,
+   "works_before": 0.206,
+   "works_after": 0.226,
+   "control_before": 0.34,
+   "control_after": 0.295,
+   "lift_dd": 1.26
+  },
+  {
+   "B": "14",
+   "name": "",
+   "works_buyers_calling_after": 9,
+   "works_before": 0.032,
+   "works_after": 0.058,
+   "control_before": 0.071,
+   "control_after": 0.103,
+   "lift_dd": 1.24
+  },
+  {
+   "B": "34",
+   "name": "vehicles",
+   "works_buyers_calling_after": 56,
+   "works_before": 0.361,
+   "works_after": 0.361,
+   "control_before": 0.417,
+   "control_after": 0.34,
+   "lift_dd": 1.23
+  },
+  {
+   "B": "85",
+   "name": "health services",
+   "works_buyers_calling_after": 23,
+   "works_before": 0.129,
+   "works_after": 0.148,
+   "control_before": 0.205,
+   "control_after": 0.199,
+   "lift_dd": 1.19
+  },
+  {
+   "B": "72",
+   "name": "IT services",
+   "works_buyers_calling_after": 45,
+   "works_before": 0.284,
+   "works_after": 0.29,
+   "control_before": 0.462,
+   "control_after": 0.404,
+   "lift_dd": 1.17
+  },
+  {
+   "B": "09",
+   "name": "energy",
+   "works_buyers_calling_after": 35,
+   "works_before": 0.239,
+   "works_after": 0.226,
+   "control_before": 0.321,
+   "control_after": 0.276,
+   "lift_dd": 1.1
+  },
+  {
+   "B": "15",
+   "name": "food",
+   "works_buyers_calling_after": 14,
+   "works_before": 0.071,
+   "works_after": 0.09,
+   "control_before": 0.186,
+   "control_after": 0.218,
+   "lift_dd": 1.09
+  },
+  {
+   "B": "39",
+   "name": "furniture",
+   "works_buyers_calling_after": 62,
+   "works_before": 0.348,
+   "works_after": 0.4,
+   "control_before": 0.365,
+   "control_after": 0.385,
+   "lift_dd": 1.09
+  },
+  {
+   "B": "48",
+   "name": "software",
+   "works_buyers_calling_after": 39,
+   "works_before": 0.265,
+   "works_after": 0.252,
+   "control_before": 0.423,
+   "control_after": 0.372,
+   "lift_dd": 1.08
+  },
+  {
+   "B": "66",
+   "name": "",
+   "works_buyers_calling_after": 31,
+   "works_before": 0.206,
+   "works_after": 0.2,
+   "control_before": 0.269,
+   "control_after": 0.244,
+   "lift_dd": 1.07
+  },
+  {
+   "B": "80",
+   "name": "education services",
+   "works_buyers_calling_after": 16,
+   "works_before": 0.103,
+   "works_after": 0.103,
+   "control_before": 0.128,
+   "control_after": 0.122,
+   "lift_dd": 1.05
+  },
+  {
+   "B": "50",
+   "name": "repair & maintenance",
+   "works_buyers_calling_after": 44,
+   "works_before": 0.284,
+   "works_after": 0.284,
+   "control_before": 0.455,
+   "control_after": 0.436,
+   "lift_dd": 1.04
+  },
+  {
+   "B": "60",
+   "name": "",
+   "works_buyers_calling_after": 28,
+   "works_before": 0.206,
+   "works_after": 0.181,
+   "control_before": 0.244,
+   "control_after": 0.205,
+   "lift_dd": 1.04
+  },
+  {
+   "B": "90",
+   "name": "cleaning / waste",
+   "works_buyers_calling_after": 67,
+   "works_before": 0.484,
+   "works_after": 0.432,
+   "control_before": 0.449,
+   "control_after": 0.41,
+   "lift_dd": 0.98
+  },
+  {
+   "B": "71",
+   "name": "architecture / engineering",
+   "works_buyers_calling_after": 93,
+   "works_before": 0.652,
+   "works_after": 0.6,
+   "control_before": 0.436,
+   "control_after": 0.417,
+   "lift_dd": 0.96
+  },
+  {
+   "B": "16",
+   "name": "",
+   "works_buyers_calling_after": 7,
+   "works_before": 0.058,
+   "works_after": 0.045,
+   "control_before": 0.071,
+   "control_after": 0.058,
+   "lift_dd": 0.95
+  },
+  {
+   "B": "79",
+   "name": "business services",
+   "works_buyers_calling_after": 50,
+   "works_before": 0.368,
+   "works_after": 0.323,
+   "control_before": 0.41,
+   "control_after": 0.378,
+   "lift_dd": 0.95
+  },
+  {
+   "B": "30",
+   "name": "IT equipment",
+   "works_buyers_calling_after": 37,
+   "works_before": 0.245,
+   "works_after": 0.239,
+   "control_before": 0.385,
+   "control_after": 0.397,
+   "lift_dd": 0.94
+  },
+  {
+   "B": "44",
+   "name": "building materials",
+   "works_buyers_calling_after": 66,
+   "works_before": 0.4,
+   "works_after": 0.426,
+   "control_before": 0.295,
+   "control_after": 0.333,
+   "lift_dd": 0.94
+  },
+  {
+   "B": "38",
+   "name": "lab instruments",
+   "works_buyers_calling_after": 21,
+   "works_before": 0.161,
+   "works_after": 0.135,
+   "control_before": 0.288,
+   "control_after": 0.269,
+   "lift_dd": 0.9
+  },
+  {
+   "B": "43",
+   "name": "",
+   "works_buyers_calling_after": 12,
+   "works_before": 0.077,
+   "works_after": 0.077,
+   "control_before": 0.096,
+   "control_after": 0.109,
+   "lift_dd": 0.88
+  },
+  {
+   "B": "98",
+   "name": "",
+   "works_buyers_calling_after": 24,
+   "works_before": 0.148,
+   "works_after": 0.155,
+   "control_before": 0.16,
+   "control_after": 0.199,
+   "lift_dd": 0.84
+  },
+  {
+   "B": "75",
+   "name": "",
+   "works_buyers_calling_after": 12,
+   "works_before": 0.077,
+   "works_after": 0.077,
+   "control_before": 0.109,
+   "control_after": 0.141,
+   "lift_dd": 0.77
+  },
+  {
+   "B": "45",
+   "name": "construction works",
+   "works_buyers_calling_after": 114,
+   "works_before": 0.935,
+   "works_after": 0.735,
+   "control_before": 0.378,
+   "control_after": 0.391,
+   "lift_dd": 0.76
+  },
+  {
+   "B": "42",
+   "name": "machinery",
+   "works_buyers_calling_after": 34,
+   "works_before": 0.303,
+   "works_after": 0.219,
+   "control_before": 0.34,
+   "control_after": 0.327,
+   "lift_dd": 0.75
+  },
+  {
+   "B": "55",
+   "name": "catering",
+   "works_buyers_calling_after": 14,
+   "works_before": 0.11,
+   "works_after": 0.09,
+   "control_before": 0.147,
+   "control_after": 0.167,
+   "lift_dd": 0.73
+  },
+  {
+   "B": "65",
+   "name": "utilities",
+   "works_buyers_calling_after": 11,
+   "works_before": 0.11,
+   "works_after": 0.071,
+   "control_before": 0.051,
+   "control_after": 0.058,
+   "lift_dd": 0.58
+  },
+  {
+   "B": "24",
+   "name": "",
+   "works_buyers_calling_after": 12,
+   "works_before": 0.155,
+   "works_after": 0.077,
+   "control_before": 0.205,
+   "control_after": 0.179,
+   "lift_dd": 0.57
+  }
+ ]
+}
