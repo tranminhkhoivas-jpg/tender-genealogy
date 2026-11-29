@@ -2,9 +2,9 @@
 
 A tender often tells you where it came from: we learn which public events come before a purchase and watch for them before the next tender appears.
 
-- **Demo page:** `docs/index.html` (one self-contained page; open it in a browser; numbers read from `viran-tender/evidence/` by `viran-tender/src/demo_page.py`)
-- **Demo video (148 s, captioned, with sound):** `docs/demo-final.mp4`
-- **Slides:** `docs/slides.pdf`
+- **Demo page (live):** https://tranminhkhoivas-jpg.github.io/tender-genealogy/ (`docs/index.html`, one self-contained page; numbers read from `viran-tender/evidence/` by `viran-tender/src/demo_page.py`)
+- **Demo video (148 s, captioned, with sound):** https://tranminhkhoivas-jpg.github.io/tender-genealogy/demo-final.mp4
+- **Slides:** https://tranminhkhoivas-jpg.github.io/tender-genealogy/slides.pdf
 - **Write-up:** [`viran-tender/WRITEUP.md`](viran-tender/WRITEUP.md) · hub fields: [`viran-tender/HUB.md`](viran-tender/HUB.md) · demo script: [`viran-tender/DEMO.md`](viran-tender/DEMO.md) · run: [`viran-tender/RUN.md`](viran-tender/RUN.md)
 
 ## What is in this repository, and what is not
